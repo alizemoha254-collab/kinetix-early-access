@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KINETIX — Early Access</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@500;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Top Bar -->
+    <header class="topbar">
+      <a href="#" class="wordmark">
+        <span class="brand-dot"></span>
+        <span>KINETIX</span>
+      </a>
+      <div class="top-note">
+        <span class="status-dot"></span>
+        <span>PRIVATE BETA • LIMITED SPOTS</span>
+      </div>
+    </header>
+
+    <!-- Main Two-Column Split -->
+    <main class="main-grid">
+      <!-- Left Column: Pitch & Benefits -->
+      <section class="intro">
+        <p class="eyebrow"><span>01 //</span>CALISTHENICS &amp; HOME TRAINING</p>
+        <h1>Make Your Training <em>Stick.</em></h1>
+        <p class="lede">
+          Stop logging bodyweight skills in messy notes apps. KINETIX tracks
+          progressions, hold times, and home sessions with zero gym bloat.
+        </p>
+
+        <div class="benefit-list">
+          <div class="benefit">
+            <span class="check">&#10003;</span>
+            <span>Track skill progressions, hold timers, and tempo—not just barbell plates</span>
+          </div>
+          <div class="benefit">
+            <span class="check">&#10003;</span>
+            <span>Zero-equipment routines built for living rooms, parks, and morning runs</span>
+          </div>
+          <div class="benefit">
+            <span class="check">&#10003;</span>
+            <span>First 50 founding testers lock in KINETIX Pro free for life</span>
+          </div>
+        </div>
+
+        <p class="fine-print">NO CREDIT CARD REQUIRED • BUILT FOR DISCIPLINED ATHLETES</p>
+      </section>
+
+      <!-- Right Column: Waitlist Card -->
+      <aside class="signup-card">
+        <div class="card-topline">
+          <span class="card-label">EARLY ACCESS</span>
+          <span class="card-count">BATCH 01 // 50 SPOTS</span>
+        </div>
+
+        <div class="card-heading">
+          <p class="eyebrow">JOIN THE ROSTER</p>
+          <h2>Request Invite</h2>
+          <p>Drop your email and primary focus to get early access as soon as invites open.</p>
+        </div>
+
+        <form id="waitlist-form" action="https://api.web3forms.com/submit" method="POST">
+          <!-- Replace YOUR_ACCESS_KEY_HERE with your free Web3Forms key -->
+          <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE" />
+          <input type="hidden" name="subject" value="New KINETIX Beta Signup" />
+
+          <label for="email">EMAIL ADDRESS</label>
+          <div class="input-wrap">
+            <span class="input-icon">@</span>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Email"
+              required
+            />
+          </div>
+
+          <label for="goal">
+            PRIMARY TRAINING GOAL <span class="optional">(REQUIRED)</span>
+          </label>
+          <div class="select-wrap">
+            <select id="goal" name="goal" required>
+              <option value="" disabled selected>Select your training focus...</option>
+              <option value="Build bodyweight strength">Build bodyweight strength</option>
+              <option value="Unlock calisthenics skills">Unlock calisthenics skills (handstand, muscle-up, planche)</option>
+              <option value="Stay consistent at home">Stay consistent with quick home workouts</option>
+              <option value="Running + calisthenics hybrid">Combine morning runs + home calisthenics</option>
+            </select>
+            <span class="select-arrow">&#9662;</span>
+          </div>
+
+          <button type="submit" id="submit-btn">
+            <span>JOIN EARLY ACCESS</span>
+            <span class="button-arrow">&rarr;</span>
+          </button>
+
+          <p id="form-message" class="form-message" role="status"></p>
+          <p class="privacy-note">
+            We only email when your invite is ready. Unsubscribe in one click.
+          </p>
+        </form>
+
+        <div class="card-footer">
+          <span>STATUS: ACCEPTING SIGNUPS</span>
+          <span>V1.0 BETA</span>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <span>&copy; 2026 KINETIX LABS</span>
+      <span class="footer-mark">BUILT FOR CONSISTENCY</span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
